@@ -35,13 +35,13 @@ aficiones:
 
 | Tecnología | Cómo la utilizo |
 | --- | --- |
-| **Python** | Fue mi primer lenguaje. Aprendí a programar con proyectos personales y durante DAM incorporé **pandas** y **NumPy** para el análisis de datos. |
+| ![Python][badge-python] | Fue mi primer lenguaje. Aprendí a programar con proyectos personales y durante DAM incorporé **pandas** y **NumPy** para el análisis de datos. |
 | ![PHP][badge-php] | Desarrollo backend en la Administración pública. Autenticación propia, SSO e integración con Cl@ve. |
 | ![PowerShell][badge-powershell] | Administración de equipos y automatización de su configuración inicial con JANUS. |
 | ![MySQL][badge-mysql] | Experiencia con SQL y bases de datos relacionales en MySQL. |
-| **Docker · Linux/Debian** | Despliegue de aplicaciones en contenedores y administración de una VPS con Debian. |
-| ![Gitea][badge-gitea] ![Git][badge-git] ![GitHub][badge-github] | Control de versiones. En el trabajo, monté Gitea y configuré un flujo de CI/CD con pruebas de integración. |
-| **JavaScript** ![HTML][badge-html] ![CSS][badge-css] | Desarrollo de interfaces web. |
+| ![Docker y Debian][badge-docker] | Despliegue de aplicaciones en contenedores y administración de una VPS con Debian. |
+| ![Gitea][badge-gitea] | Control de versiones con Git y GitHub. En el trabajo, monté Gitea y configuré un flujo de CI/CD con pruebas de integración. |
+| ![JavaScript][badge-javascript] | Desarrollo de interfaces web con JavaScript, HTML y CSS. |
 
 ## Proyectos destacados
 
@@ -134,11 +134,10 @@ Me interesa conectar con profesionales del desarrollo backend, la identidad digi
 
 <!-- Añadir la URL de LinkedIn y el correo profesional elegidos para el perfil público. -->
 
+[badge-python]: ./assets/python.svg
 [badge-php]: ./assets/php.svg
 [badge-powershell]: ./assets/powershell.svg
 [badge-mysql]: ./assets/mysql.svg
+[badge-docker]: ./assets/docker.svg
 [badge-gitea]: ./assets/gitea.svg
-[badge-git]: ./assets/git.svg
-[badge-github]: ./assets/github.svg
-[badge-html]: ./assets/html.svg
-[badge-css]: ./assets/css.svg
+[badge-javascript]: ./assets/javascript.svg
