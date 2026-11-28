@@ -1,10 +1,10 @@
-<p align="center">
-  <img src="./github_perfil.jpg" alt="Retrato de Daniel Abellán" width="112" height="112">
-</p>
-
 <h1 align="center">Daniel Abellán</h1>
 
 <p align="center"><strong>Desarrollador backend en la Administración pública · PHP, identidad digital y DevOps</strong></p>
+
+<p align="center">
+  <img src="./assets/tecnologias.svg" alt="PHP, Python, PowerShell, JavaScript, HTML, CSS, Git, GitHub, Docker, Linux y Debian" width="554">
+</p>
 
 <p align="center">
   <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a>
@@ -12,39 +12,54 @@
 
 ## Sobre mí
 
-Tengo amplia experiencia desarrollando en PHP para la Administración pública, especialmente en autenticación e identidad digital. He desarrollado sistemas de autenticación propios e implementado soluciones de inicio de sesión único (SSO). En DevOps, he montado un servidor Gitea para mi entorno de trabajo.
+Tengo amplia experiencia desarrollando en PHP para la Administración pública, especialmente en autenticación e identidad digital. También he implantado el control de versiones y la integración y el despliegue continuos (CI/CD) en mi departamento.
 
 ```yaml
 trayectoria:
-  - Economía
+  - Graduado en Economía
   - Soporte TIC
   - Desarrollo de software en la Administración pública
 formación_actual: Desarrollo de Aplicaciones Multiplataforma (DAM)
 áreas_de_trabajo:
   - Desarrollo backend con PHP
   - Autenticación e identidad digital
-  - Infraestructura de desarrollo
+  - Infraestructura para CI/CD y despliegues en producción
+  - Automatización de la puesta a punto de equipos
+aficiones:
+  - Finanzas
+  - Deporte
+  - Lectura
 ```
 
 ## Tecnologías
 
-| Área | Experiencia y aprendizaje |
+| Tecnología | Cómo la utilizo |
 | --- | --- |
-| Backend e identidad | ![PHP][badge-php] · Autenticación propia, SSO e integración con Cl@ve |
-| Bases de datos | SQL y modelado relacional como áreas de formación |
-| Infraestructura | ![Gitea][badge-gitea] · Despliegue de un servidor propio de repositorios Git |
-| Automatización | Pruebas y compilaciones automatizadas como áreas de aprendizaje |
-| Herramientas y desarrollo web | ![Git][badge-git] ![GitHub][badge-github] ![HTML][badge-html] ![CSS][badge-css] |
+| **Python** | Fue mi primer lenguaje. Aprendí a programar con proyectos personales y durante DAM incorporé **pandas** y **NumPy** para el análisis de datos. |
+| ![PHP][badge-php] | Desarrollo backend en la Administración pública. Autenticación propia, SSO e integración con Cl@ve. |
+| ![PowerShell][badge-powershell] | Administración de equipos y automatización de su configuración inicial con JANUS. |
+| ![MySQL][badge-mysql] | Experiencia con SQL y bases de datos relacionales en MySQL. |
+| **Docker · Linux/Debian** | Despliegue de aplicaciones en contenedores y administración de una VPS con Debian. |
+| ![Gitea][badge-gitea] ![Git][badge-git] ![GitHub][badge-github] | Control de versiones. En el trabajo, monté Gitea y configuré un flujo de CI/CD con pruebas de integración. |
+| **JavaScript** ![HTML][badge-html] ![CSS][badge-css] | Desarrollo de interfaces web. |
 
 ## Proyectos destacados
 
 ### 🔐 Autenticación e integración con Cl@ve
 
-En mi trabajo como desarrollador en la Administración pública he creado sistemas de autenticación propios y he implementado SSO para compartir el inicio de sesión entre aplicaciones. También implementé la integración con la pasarela de identificación electrónica para que las personas usuarias pudieran acreditar su identidad al acceder al servicio. [Pasarela Cl@ve](https://clave.gob.es/clave/funcionalidad)
+En la Administración pública he desarrollado sistemas de autenticación propios e implementado soluciones de inicio de sesión único (SSO) para compartir el acceso entre aplicaciones. También integré la pasarela de identificación electrónica Cl@ve para que las personas usuarias pudieran identificarse al acceder a un servicio público. [Pasarela Cl@ve](https://clave.gob.es/clave/funcionalidad)
 
-### 🛠️ Servidor Gitea en mi entorno de trabajo
+### 🛠️ Gitea y CI/CD en la Administración pública
 
-Monté y configuré un servidor propio de Gitea para alojar repositorios Git y trabajar con ellos en el día a día. [Gitea](https://about.gitea.com/products/gitea/)
+Introduje el control de versiones en un departamento que todavía no lo utilizaba. Monté y configuré el servidor Gitea e implementé el pipeline de integración y despliegue continuos, incluidas las pruebas de integración. Los cambios en la rama `main` ponen en marcha el flujo, que ejecuta las pruebas y automatiza el despliegue a producción. [Gitea](https://about.gitea.com/products/gitea/)
+
+### 💻 JANUS · Puesta a punto de equipos con PowerShell
+
+Creé JANUS para automatizar la preparación inicial de ordenadores en el equipo de IT. El script agrupa en funciones de PowerShell la instalación de programas y la aplicación de las configuraciones necesarias. Así, el personal de IT puede preparar nuevos equipos sin repetir cada paso a mano.
+
+### 🚀 Despliegue de una aplicación en una VPS
+
+Desarrollé una aplicación junto con mi socio y me encargué de toda la infraestructura de su despliegue. Preparé una VPS con Debian, configuré el acceso por SSH y desplegué la aplicación con contenedores, un proxy inverso, una base de datos y copias de seguridad. También creé una página interna para consultar el estado del servidor.
 
 <details>
 <summary>Proyectos de formación</summary>
@@ -56,7 +71,7 @@ Monté y configuré un servidor propio de Gitea para alojar repositorios Git y t
 
 ## Arquitectura e infraestructura
 
-**Identificación electrónica con Cl@ve.** Esquema conceptual del recorrido desde el servicio público hasta la pasarela de identificación.
+**Integración con Cl@ve.** Recorrido desde el servicio público hasta la pasarela de identificación.
 
 ```mermaid
 flowchart LR
@@ -69,17 +84,33 @@ flowchart LR
     class Pasarela identidad
 ```
 
-**Servidor de desarrollo con Gitea.** Vista general del acceso a los repositorios Git en una instancia autogestionada.
+**CI/CD en Gitea.** El flujo incluye pruebas de integración y despliegue a producción.
 
 ```mermaid
 flowchart LR
-    Desarrollo["Entorno de desarrollo"] --> Servidor["Servidor Gitea"]
-    Servidor --> Repositorios[("Repositorios Git")]
+    Cambios["Cambios en main"] --> Canalizacion["Pipeline de CI/CD en Gitea"]
+    Canalizacion --> Pruebas["Pruebas de integración"]
+    Canalizacion --> Produccion["Despliegue a producción"]
+
+    classDef servicio fill:#115E59,stroke:#38A89D,color:#FFFFFF
+    classDef destino fill:#FDE8BB,stroke:#9A5D00,color:#382200
+    class Canalizacion,Pruebas servicio
+    class Produccion destino
+```
+
+**Despliegue en la VPS.** Vista general del tráfico web y los servicios desplegados.
+
+```mermaid
+flowchart LR
+    Trafico["Tráfico web"] --> Proxy["Proxy inverso"]
+    Proxy --> Aplicacion["Aplicación en contenedores"]
+    Aplicacion --> Base[("Base de datos")]
+    Base --> Copias["Copias de seguridad"]
 
     classDef servicio fill:#115E59,stroke:#38A89D,color:#FFFFFF
     classDef almacenamiento fill:#FDE8BB,stroke:#9A5D00,color:#382200
-    class Servidor servicio
-    class Repositorios almacenamiento
+    class Proxy,Aplicacion servicio
+    class Base,Copias almacenamiento
 ```
 
 ## Principios de ingeniería
@@ -89,18 +120,23 @@ flowchart LR
 - **Automatización.** Hacer que las comprobaciones se puedan repetir en local y en integración continua.
 - **Mantenibilidad.** Documentar cómo se pone en marcha un servicio y por qué se tomaron las decisiones que condicionan cambios futuros.
 
+## 🤖 IA y desarrollo agéntico
+
+Estoy desarrollando proyectos con flujos de trabajo de agentes de IA y probando cómo coordinar equipos de agentes para repartir tareas de implementación y revisión. Uso {ai} Engineering como framework de desarrollo agéntico. Asisto con frecuencia a los encuentros de Arcasiles Community para seguir aprendiendo y conocer cómo otras personas aplican estas herramientas. [{ai} Engineering](https://github.com/arcasilesgroup/ai-engineering) · [Arcasiles Community](https://arcasiles.com/es/community)
+
 ## Qué estoy aprendiendo
 
-- 📚 **Formación en DAM.** Profundizo en diseño de APIs, modelado de datos y pruebas automatizadas.
-- 🧪 **Laboratorios personales.** Quiero ampliar mi experiencia de infraestructura con entornos reproducibles mediante contenedores y automatización de pruebas.
+📚 En DAM sigo profundizando en el diseño de APIs, el modelado de datos y las pruebas automatizadas.
 
 ## Contacto
 
-Me interesa conectar con profesionales del desarrollo backend, la identidad digital y DevOps.
+Me interesa conectar con profesionales del desarrollo backend, la identidad digital, DevOps y el desarrollo agéntico.
 
 <!-- Añadir la URL de LinkedIn y el correo profesional elegidos para el perfil público. -->
 
 [badge-php]: ./assets/php.svg
+[badge-powershell]: ./assets/powershell.svg
+[badge-mysql]: ./assets/mysql.svg
 [badge-gitea]: ./assets/gitea.svg
 [badge-git]: ./assets/git.svg
 [badge-github]: ./assets/github.svg
