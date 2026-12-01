@@ -130,7 +130,7 @@ Estoy desarrollando proyectos con flujos de trabajo de agentes de IA y probando 
 
 ## Contacto
 
-Me interesa conectar con profesionales del desarrollo backend, la identidad digital, DevOps y el desarrollo agéntico.
+abellancid@gmail.com
 
 <!-- Añadir la URL de LinkedIn y el correo profesional elegidos para el perfil público. -->
 
