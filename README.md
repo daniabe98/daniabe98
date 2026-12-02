@@ -132,7 +132,7 @@ Estoy desarrollando proyectos con flujos de trabajo de agentes de IA y probando 
 
 abellancid@gmail.com
 
-<!-- Añadir la URL de LinkedIn y el correo profesional elegidos para el perfil público. -->
+[LinkedIn](https://www.linkedin.com/in/daniel-abell%C3%A1n-cid-b67a1314b/)
 
 [badge-python]: ./assets/python.svg
 [badge-php]: ./assets/php.svg
