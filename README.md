@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a>
+  <a href="https://daniabe98.github.io/">Portfolio</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a>
 </p>
 
 ## Sobre mí
