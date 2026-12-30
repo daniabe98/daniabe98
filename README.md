@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://daniabe98.github.io/">Portfolio</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a>
+  <a href="https://daniabe98.github.io/">Portfolio</a> · <a href="https://daniabe98.github.io/cv/">Mi CV</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a>
 </p>
 
 ## Sobre mí
@@ -19,7 +19,7 @@ trayectoria:
   - Graduado en Economía
   - Soporte TIC
   - Desarrollo de software en la Administración pública
-formación_actual: Desarrollo de Aplicaciones Multiplataforma (DAM)
+formación_actual: Desarrollo de Aplicaciones Web (DAW)
 áreas_de_trabajo:
   - Desarrollo backend con PHP
   - Autenticación e identidad digital
@@ -35,7 +35,7 @@ aficiones:
 
 | Tecnología | Cómo la utilizo |
 | --- | --- |
-| ![Python][badge-python] | Fue mi primer lenguaje. Aprendí a programar con proyectos personales y durante DAM incorporé **pandas** y **NumPy** para el análisis de datos. |
+| ![Python][badge-python] | Fue mi primer lenguaje. Aprendí a programar con proyectos personales y durante DAW incorporé **pandas** y **NumPy** para el análisis de datos. |
 | ![PHP][badge-php] | Desarrollo backend en la Administración pública. Autenticación propia, SSO e integración con Cl@ve. |
 | ![PowerShell][badge-powershell] | Administración de equipos y automatización de su configuración inicial con JANUS. |
 | ![MySQL][badge-mysql] | Experiencia con SQL y bases de datos relacionales en MySQL. |
@@ -126,7 +126,7 @@ Estoy desarrollando proyectos con flujos de trabajo de agentes de IA y probando 
 
 ## Qué estoy aprendiendo
 
-📚 En DAM sigo profundizando en el diseño de APIs, el modelado de datos y las pruebas automatizadas.
+📚 En DAW sigo profundizando en el diseño de APIs, el modelado de datos y las pruebas automatizadas.
 
 ## Contacto
 
